@@ -1532,6 +1532,16 @@
       <b><a href="https://modrinth.com/mod/combat-roll">Combat Roll</a></b>
     </td>
   </tr>
+  <tr>
+    <td>
+      <a href="https://modrinth.com/mod/armor-stands">
+        <img src="https://cdn.modrinth.com/data/FlC9CXUY/30c6137783e10902e64fe801bd3bae9f46af0177.png" width="32">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://modrinth.com/mod/armor-stands">Armor Stands</a></b>
+    </td>
+  </tr>
   </table>
 
 ---
