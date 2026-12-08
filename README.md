@@ -1542,6 +1542,16 @@
       <b><a href="https://modrinth.com/mod/armor-stands">Armor Stands</a></b>
     </td>
   </tr>
+  <tr>
+    <td>
+      <a href="https://modrinth.com/mod/guard-villagers-fabricquilt">
+        <img src="https://cdn.modrinth.com/data/59rkB3YY/b95a237f1b05eb3aa8e27b16b756db99d327c37f_96.webp" width="32">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://modrinth.com/mod/guard-villagers-fabricquilt">Guard Villagers (Fabric/Quilt)</a></b>
+    </td>
+  </tr>
   </table>
 
 ---
