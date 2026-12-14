@@ -240,6 +240,101 @@
   </tr>
   </table>
 
+**Farmer's Delight Series:**
+
+   <table>
+    <tr>
+    <td>
+      <a href="https://modrinth.com/mod/farmers-delight">
+        <img src="https://cdn.modrinth.com/data/R2OftAxM/8e7aa38ab94d94bb0a2894a218b69beb49002b34.png" width="32">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://modrinth.com/mod/farmers-delight">Farmer's Delight</a></b>
+    </td>
+  </tr>
+       <tr>
+    <td>
+      <a href="https://modrinth.com/mod/farmers-delight-refabricated">
+        <img src="https://cdn.modrinth.com/data/7vxePowz/26e8448993e9bda4dba92b6e7a1a13d9c4333138.png" width="32">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://modrinth.com/mod/farmers-delight-refabricated">Farmer's Delight Refabricated</a></b>
+    </td>
+  </tr>
+   <tr>
+    <td>
+      <a href="https://modrinth.com/mod/farmers-delight-fabric">
+        <img src="https://cdn.modrinth.com/data/4EakbH8e/icon.png" width="32">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://modrinth.com/mod/farmers-delight-fabric">[Deprecated] Farmer's Delight [Fabric]</a></b>
+    </td>
+  </tr>
+   <tr>
+    <td>
+      <a href="https://modrinth.com/mod/brewin-and-chewin">
+        <img src="https://cdn.modrinth.com/data/hIu9KJTT/f7c591a80046859d3d45c04ecbbc54d264483d5e.png" width="32">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://modrinth.com/mod/brewin-and-chewin">Brewin' And Chewin'</a></b>
+    </td>
+  </tr>
+   <tr>
+    <td>
+      <a href="https://www.curseforge.com/minecraft/mc-mods/farmers-respite">
+        <img src="https://media.forgecdn.net/avatars/thumbnails/460/721/64/64/637739148850316506.png" width="32">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://www.curseforge.com/minecraft/mc-mods/farmers-respite">Farmer's Respite</a></b>
+    </td>
+  </tr>
+   <tr>
+    <td>
+      <a href="https://modrinth.com/mod/vintage-delight">
+        <img src="https://cdn.modrinth.com/data/T7XZLHGD/c16e41dfab547d38893425286ef80c4b6ea768d3.png" width="32">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://modrinth.com/mod/vintage-delight">Vintage Delight</a></b>
+    </td>
+  </tr>
+   <tr>
+    <td>
+      <a href="https://modrinth.com/mod/hearth-and-harvest">
+        <img src="https://cdn.modrinth.com/data/8EEEXOzj/32ad1244471cbf794f6229476bc80c612bb9bd54.png" width="32">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://modrinth.com/mod/hearth-and-harvest">Hearth and Harvest</a></b>
+    </td>
+  </tr>
+   <tr>
+    <td>
+      <a href="https://modrinth.com/mod/crabbers-delight">
+        <img src="https://cdn.modrinth.com/data/gBGdVBJy/dda9137ec6e5a1abccbf921e100c20dcfa5cba2d.png" width="32">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://modrinth.com/mod/crabbers-delight">Crabber's Delight</a></b>
+    </td>
+  </tr>
+   <tr>
+    <td>
+      <a href="https://modrinth.com/mod/frycooks-delight">
+        <img src="https://cdn.modrinth.com/data/Kbl6BTg5/8ccb96b404499e52c208e5ee0b36cff7c3ec7ce7.png" width="32">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://modrinth.com/mod/frycooks-delight">Frycook's Delight</a></b>
+    </td>
+  </tr>
+</table>
+
 **Let's Do Series:**
 
  <table>
@@ -383,102 +478,27 @@
       <b><a href="https://modrinth.com/mod/lets-do-wildernature">[Let's Do] WilderNature</a></b>
     </td>
   </tr>
+     <tr>
+    <td>
+      <a href="https://modrinth.com/mod/lets-do-lilis-pottery">
+        <img src="https://cdn.modrinth.com/data/sHiqiJIU/27dc224cda797b125f70d3f73955fb9d2bbbaa1e_96.webp" width="32">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://modrinth.com/mod/lets-do-lilis-pottery">[Let's Do] Lili's Pottery</a></b>
+    </td>
+  </tr>
+     <tr>
+    <td>
+      <a href="https://modrinth.com/mod/lets-do-smoker">
+        <img src="https://cdn.modrinth.com/data/j6CTL5tN/10b1812b5b730fea66edbf30bc39d2b54be56ae5_96.webp" width="32">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://modrinth.com/mod/lets-do-smoker">[Let's Do] Smoker</a></b>
+    </td>
+  </tr>
  </table>
-
-**Farmer's Delight Series:**
-
-   <table>
-    <tr>
-    <td>
-      <a href="https://modrinth.com/mod/farmers-delight">
-        <img src="https://cdn.modrinth.com/data/R2OftAxM/8e7aa38ab94d94bb0a2894a218b69beb49002b34.png" width="32">
-      </a>
-    </td>
-    <td>
-      <b><a href="https://modrinth.com/mod/farmers-delight">Farmer's Delight</a></b>
-    </td>
-  </tr>
-       <tr>
-    <td>
-      <a href="https://modrinth.com/mod/farmers-delight-refabricated">
-        <img src="https://cdn.modrinth.com/data/7vxePowz/26e8448993e9bda4dba92b6e7a1a13d9c4333138.png" width="32">
-      </a>
-    </td>
-    <td>
-      <b><a href="https://modrinth.com/mod/farmers-delight-refabricated">Farmer's Delight Refabricated</a></b>
-    </td>
-  </tr>
-   <tr>
-    <td>
-      <a href="https://modrinth.com/mod/farmers-delight-fabric">
-        <img src="https://cdn.modrinth.com/data/4EakbH8e/icon.png" width="32">
-      </a>
-    </td>
-    <td>
-      <b><a href="https://modrinth.com/mod/farmers-delight-fabric">[Deprecated] Farmer's Delight [Fabric]</a></b>
-    </td>
-  </tr>
-   <tr>
-    <td>
-      <a href="https://modrinth.com/mod/brewin-and-chewin">
-        <img src="https://cdn.modrinth.com/data/hIu9KJTT/f7c591a80046859d3d45c04ecbbc54d264483d5e.png" width="32">
-      </a>
-    </td>
-    <td>
-      <b><a href="https://modrinth.com/mod/brewin-and-chewin">Brewin' And Chewin'</a></b>
-    </td>
-  </tr>
-   <tr>
-    <td>
-      <a href="https://www.curseforge.com/minecraft/mc-mods/farmers-respite">
-        <img src="https://media.forgecdn.net/avatars/thumbnails/460/721/64/64/637739148850316506.png" width="32">
-      </a>
-    </td>
-    <td>
-      <b><a href="https://www.curseforge.com/minecraft/mc-mods/farmers-respite">Farmer's Respite</a></b>
-    </td>
-  </tr>
-   <tr>
-    <td>
-      <a href="https://modrinth.com/mod/vintage-delight">
-        <img src="https://cdn.modrinth.com/data/T7XZLHGD/c16e41dfab547d38893425286ef80c4b6ea768d3.png" width="32">
-      </a>
-    </td>
-    <td>
-      <b><a href="https://modrinth.com/mod/vintage-delight">Vintage Delight</a></b>
-    </td>
-  </tr>
-   <tr>
-    <td>
-      <a href="https://modrinth.com/mod/hearth-and-harvest">
-        <img src="https://cdn.modrinth.com/data/8EEEXOzj/0910201ffdd04d5b8485b6cf2b0417a0c372286b.png" width="32">
-      </a>
-    </td>
-    <td>
-      <b><a href="https://modrinth.com/mod/hearth-and-harvest">Hearth and Harvest</a></b>
-    </td>
-  </tr>
-   <tr>
-    <td>
-      <a href="https://modrinth.com/mod/crabbers-delight">
-        <img src="https://cdn.modrinth.com/data/gBGdVBJy/dda9137ec6e5a1abccbf921e100c20dcfa5cba2d.png" width="32">
-      </a>
-    </td>
-    <td>
-      <b><a href="https://modrinth.com/mod/crabbers-delight">Crabber's Delight</a></b>
-    </td>
-  </tr>
-   <tr>
-    <td>
-      <a href="https://modrinth.com/mod/frycooks-delight">
-        <img src="https://cdn.modrinth.com/data/Kbl6BTg5/8ccb96b404499e52c208e5ee0b36cff7c3ec7ce7.png" width="32">
-      </a>
-    </td>
-    <td>
-      <b><a href="https://modrinth.com/mod/frycooks-delight">Frycook's Delight</a></b>
-    </td>
-  </tr>
-</table>
 
 **Other Mods:**
 
@@ -654,6 +674,16 @@
    </tr>
    <tr>
     <td>
+      <a href="https://modrinth.com/mod/the-fletching-table-mod">
+        <img src="https://cdn.modrinth.com/data/FDFAU39Q/a98c0e4dfe51cf2aecb7bcf11f375f0f710c1676.png" width="32">
+      </a>
+    </td>
+    <td>
+      <b><a href="https://modrinth.com/mod/the-fletching-table-mod">The Fletching Table Mod</a></b>
+    </td>
+   </tr>
+   <tr>
+    <td>
       <a href="https://modrinth.com/mod/field-guide">
         <img src="https://cdn.modrinth.com/data/72RRCWM6/aff8f944a75aecb78ae9324be9d6880049cf026e.png" width="32">
       </a>
@@ -665,7 +695,7 @@
    <tr>
     <td>
       <a href="https://modrinth.com/mod/reliable-advancements">
-        <img src="https://cdn.modrinth.com/data/xVwaUG1g/f12af64d7ec460bf6024e44504b007333e237d8c.png" width="32">
+        <img src="https://cdn.modrinth.com/data/xVwaUG1g/35dbeafe7957c2c56699e42484b62dfc62e954a7.png" width="32">
       </a>
     </td>
     <td>
@@ -695,7 +725,7 @@
      <tr>
     <td>
       <a href="https://modrinth.com/mod/no-chat-reports">
-        <img src="https://cdn.modrinth.com/data/qQyHxfxd/icon.png" width="32">
+        <img src="https://cdn.modrinth.com/data/qQyHxfxd/0a88ddeb37b96a2a9e514db545253012368fe924.png" width="32">
       </a>
     </td>
     <td>
@@ -1315,7 +1345,7 @@
    <tr>
     <td>
       <a href="https://modrinth.com/mod/boss-checklist">
-        <img src="https://cdn.modrinth.com/data/z1Dv56jq/89fde04d88799a7f885851e60101deb0d3162121_96.webp" width="32">
+        <img src="https://cdn.modrinth.com/data/z1Dv56jq/e7016a4cc4957c3b395b2cc25479de4289d4572c_96.webp" width="32">
       </a>
     </td>
     <td>
